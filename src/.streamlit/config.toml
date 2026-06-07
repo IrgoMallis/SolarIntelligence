@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#00D689"   # Verde primário (cor de destaque/seleção)
+backgroundColor = "#F7FAFC" # Fundo da página
+secondaryBackgroundColor = "#FFFFFF" # Fundo da Sidebar
+textColor = "#2D3748"
+font = "sans serif"
