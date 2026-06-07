@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Segredos / variaveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Banco de dados
+*.db
+*.sqlite
+*.sqlite3
+banco_dados/*.db
+
+# Arquivos Excel/CSV de dados brutos (contem informacoes sensiveis)
+dados_brutos/*.xlsx
+dados_brutos/*.xlsm
+dados_brutos/*.xls
+dados_brutos/*.csv
+
+# Excecao: mantem as planilhas de exemplo (dados ficticios/anonimizados)
+!dados_brutos/exemplo_*.xlsx
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Arquivos temporarios
+*.tmp
+*.temp
